@@ -1,0 +1,24 @@
+{
+  "name": "quorumescrowx-cctp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QuorumEscrowX (CCTP Sepolia -> Base) hackathon project",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy:base": "ts-node scripts/deploy-base.ts",
+    "cctp:burn": "ts-node scripts/cctp-burn-eth.ts",
+    "cctp:mint+snapshot": "ts-node scripts/cctp-mint-and-snapshot.ts",
+    "escrow:create": "ts-node scripts/create-escrow.ts",
+    "escrow:fund+dispute": "ts-node scripts/fund-and-dispute.ts",
+    "escrow:vote+execute": "ts-node scripts/vote-and-execute.ts"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@types/node": "^20.11.30",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.4",
+    "hardhat": "^2.22.16",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}

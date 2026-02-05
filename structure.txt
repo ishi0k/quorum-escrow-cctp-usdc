@@ -1,0 +1,18 @@
+quorum-escrow-cctp-usdc/
+├── contracts/
+│   └── QuorumEscrowReceiver.sol
+├── scripts/
+│   ├── deploy-base.ts
+│   ├── cctp-burn-eth.ts
+│   ├── cctp-mint-and-snapshot.ts
+│   ├── create-escrow.ts
+│   ├── fund-and-dispute.ts
+│   ├── vote-and-execute.ts
+│   └── execute-only.ts
+├── scripts/lib/
+│   └── state.ts
+├── .env.example
+├── README.md
+├── package.json
+├── tsconfig.json
+└── hardhat.config.ts
